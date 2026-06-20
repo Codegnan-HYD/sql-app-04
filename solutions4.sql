@@ -1,4 +1,4 @@
-USE Mazhar;
+USE codegnan_jfs_mazhar;
 
 -- Exercises – Part 1-- 
 CREATE TABLE students (
